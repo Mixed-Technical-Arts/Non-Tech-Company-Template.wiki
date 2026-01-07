@@ -1,8 +1,9 @@
 # [Insert Meeting Title]
 
-**Date:** *[Insert date in YYYY-MM-DD format, e.g., 2025-01-07]*
-**Time:** *[Insert start time - end time, including timezone, e.g., 10:00 AM - 11:00 AM UTC]*
-**Location:** *[Insert location or meeting link, e.g., Jitsi, Zoom, Conference Room A]*
+**Date:** YYYY-MM-DD
+**Time:** 10:30 AM - 11:00 AM IST
+**Location:** SKV Conference Room
+
 **Attendees Present:**
 *   *[Name 1 (Initials)]*
 *   *[Name 2 (Initials)]*
